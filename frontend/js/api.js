@@ -1,4 +1,6 @@
-const API_URL = "http://127.0.0.1:8000/api";
+const API_URL = ["127.0.0.1", "localhost"].includes(location.hostname)
+  ? "http://127.0.0.1:8000/api"
+  : "https://student-voice-portal-live-production.up.railway.app/api";
 
 // FastAPI sends a text for our own errors, and a list for a field that failed its check
 function errorText(detail) {
